@@ -1,0 +1,13 @@
+p{
+    color: red;}
+    div{
+    box-sizing: border-box;
+    font-size: 10px;
+    font-family: Arial, sans-serif;
+    padding: 50px;
+    border: 1px solid black;
+    height: 400px;
+    width: 500px;
+
+    
+    }
